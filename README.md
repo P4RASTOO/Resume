@@ -1,7 +1,7 @@
 # Parastoo Azimi — Resume & Career Snapshot
 
-📄 **[Interactive Web Resume](https://p4rastoo.github.io/resume/)**  
-📥 **[Download 1-Page ATS PDF](https://p4rastoo.github.io/resume/assets/Parastoo_Azimi_Resume.pdf)**
+📄 **[Interactive Web Resume](https://p4rastoo.github.io/Resume/)**  
+📥 **[Download 1-Page ATS PDF](https://p4rastoo.github.io/Resume/assets/Parastoo_Azimi_Resume.pdf)**
 
 ## Overview
 Customer Success & Operations leader with 9+ years of experience driving client retention, escalations, and service quality across high-volume consumer and partner environments, expanding into data analytics and business intelligence with Python, SQL, Excel, and IBM Cognos Analytics.
